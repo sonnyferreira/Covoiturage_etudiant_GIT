@@ -85,8 +85,3 @@ Personne, même l'administrateur, ne pousse directement sur `main` ou `develop` 
 
 ### Bilan
 Le Git Flow et les règles de protection imposent une discipline, mais garantissent que `main` et `develop` restent stables et que chaque modification est relue. Les branches dédiées et les commits fréquents rendent l'historique lisible et permettent de revenir en arrière à tout moment. Pour la suite, l'objectif est que chaque membre réalise au moins un cycle complet : branche, commits, Pull Request et relecture.
-
-- Mise en place du dépôt, de `develop` et des protections de branches
-- Rédaction de l'organisation via plusieurs commits et une Pull Request
-- Difficultés rencontrées : ...
-- Bilan : ...
