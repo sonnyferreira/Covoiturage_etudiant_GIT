@@ -61,6 +61,21 @@ Tous les membres développent et relisent au moins une fois.
 
 ## 4. Rapport
 
+### Ce qui a été mis en place
+- Création du dépôt et de la branche `develop`, définie comme branche par défaut
+- Protection de `main` et `develop` : Pull Request obligatoire, 1 approbation, suppression et force push interdits
+- Rédaction de l'organisation du projet sur une branche dédiée (`docs/definition-projet`), en plusieurs commits et par plusieurs membres
+- Fusion dans `develop` via une Pull Request relue et approuvée
+
+### Difficultés rencontrées
+- Prise en main des branches protégées : impossible de modifier directement `develop`, il faut systématiquement passer par une branche et une Pull Request
+- Un membre ne peut pas approuver sa propre Pull Request : il faut coordonner l'équipe pour chaque relecture
+- Le README a été modifié de nombreuses fois (taille de l'équipe, répartition des rôles, sections retirées puis réécrites) : l'historique des commits a permis de suivre et de retrouver chaque version
+- Répartir le travail pour que chacun participe, alors que la majorité des modifications venait d'une seule personne
+
+### Bilan
+Le Git Flow et les règles de protection imposent une discipline, mais garantissent que `main` et `develop` restent stables et que chaque modification est relue. Les branches dédiées et les commits fréquents rendent l'historique lisible et permettent de revenir en arrière à tout moment. Pour la suite, l'objectif est que chaque membre réalise au moins un cycle complet : branche, commits, Pull Request et relecture.
+
 - Mise en place du dépôt, de `develop` et des protections de branches
 - Rédaction de l'organisation via plusieurs commits et une Pull Request
 - Difficultés rencontrées : ...
