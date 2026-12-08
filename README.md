@@ -42,6 +42,16 @@ Tous les membres développent et relisent au moins une fois.
 - **Pull Requests** : relecture avant fusion
 - **GitHub Actions** : tests et déploiement automatiques
 
+### Droits
+
+| Membre(s) | Droit GitHub | Peut faire |
+| --- | --- | --- |
+| Sonny FERREIRA | Admin | Gérer les accès, les protections de branches et les paramètres du dépôt |
+| Jules BOUSQUET, Quentin MONTREUIL | Write | Fusionner `develop` dans `main`, créer les tags et les releases |
+| Romain JEAN, Eddy DUMONI, Lorenzo GUILLERMAZ, Noah DUBOEUF | Write | Créer des branches, pousser, ouvrir et relire des Pull Requests |
+
+Personne, même l'administrateur, ne pousse directement sur `main` ou `develop` : tout passe par une Pull Request approuvée.
+
 ### Règles
 - Aucun push direct sur `main` ni `develop` (branches protégées)
 - Toute modification passe par une Pull Request vers `develop`
