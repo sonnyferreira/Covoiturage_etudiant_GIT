@@ -1,7 +1,7 @@
 # Covoiturage étudiant — Organisation du versioning
 
 Projet réalisé dans le cadre du cours de versioning Git.
-Application de covoiturage étudiant développée par une équipe de 8 personnes.
+Application de covoiturage étudiant développée par une équipe de 7 personnes.
 
 ## 1. Définition du projet
 
